@@ -1,0 +1,17 @@
+[project]
+name = "tax_rules_zw"
+version = "0.1.0"
+description = "Example tax rules provider package for one country."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "AtlasFortis" }
+]
+
+[project.urls]
+home = "https://github.com/seu-org/tax_rules_zw"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
